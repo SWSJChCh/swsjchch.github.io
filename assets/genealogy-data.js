@@ -277,7 +277,7 @@ window.GENEALOGY_DATA = {
       "caption": "DPhil 2026 · Oxford",
       "dateLabel": "2026",
       "dateKind": "Qualification year",
-      "description": "Samuel Johnson works in mathematical biology, developing mathematical models of cell migration.",
+      "description": "Postdoctoral researcher in mathematical epidemiology at Oxford, whose DPhil modelled single and collective cell migration in the cranial neural crest.",
       "reading": [
         {
           "label": "Oxford profile",
@@ -312,7 +312,7 @@ window.GENEALOGY_DATA = {
       "caption": "DPhil 1985 · Oxford",
       "dateLabel": "1985",
       "dateKind": "Qualification year",
-      "description": "Philip Maini is a mathematical biologist whose work explores pattern formation and developmental processes.",
+      "description": "Professor of Mathematical Biology at Oxford, known for mathematical models of embryonic pattern formation, wound healing and tumour growth.",
       "reading": [
         {
           "label": "Wikipedia",
@@ -348,7 +348,7 @@ window.GENEALOGY_DATA = {
       "caption": "DPhil 2005 · Oxford",
       "dateLabel": "2005",
       "dateKind": "Qualification year",
-      "description": "Ruth Baker works on mathematical and computational modelling in biology.",
+      "description": "Professor of Applied Mathematics at Oxford who develops mathematical, computational and statistical methods for cell and developmental biology, from cell migration to tissue morphogenesis.",
       "reading": [
         {
           "label": "Wikipedia",
@@ -384,7 +384,7 @@ window.GENEALOGY_DATA = {
       "caption": "Mathematical biology",
       "dateLabel": "1955",
       "dateKind": "Qualification year",
-      "description": "James Dickson Murray is known for his Mathematical Biology books and for mathematical modelling across the life sciences.",
+      "description": "Scottish mathematician best known for his textbook Mathematical Biology and for founding the Centre for Mathematical Biology at Oxford.",
       "reading": [
         {
           "label": "Wikipedia",
@@ -414,7 +414,7 @@ window.GENEALOGY_DATA = {
       "caption": "St Andrews",
       "dateLabel": "1950",
       "dateKind": "Qualification year",
-      "description": "Included as a connecting figure in the selected academic lineage.",
+      "description": "Scottish numerical analyst at Dundee, known for influential research and textbooks on finite-difference and finite-element methods for partial differential equations.",
       "reading": [
         {
           "label": "MGP record",
@@ -443,7 +443,7 @@ window.GENEALOGY_DATA = {
       "caption": "Amsterdam",
       "dateLabel": "1930",
       "dateKind": "Qualification year",
-      "description": "Included as a connecting figure in the selected academic lineage.",
+      "description": "Scottish mathematician at St Andrews, known for work on the representation theory of the symmetric group and for university textbooks such as Vector Methods.",
       "reading": [
         {
           "label": "Genealogy source",
@@ -473,7 +473,7 @@ window.GENEALOGY_DATA = {
       "caption": "Vienna",
       "dateLabel": "1910",
       "dateKind": "Qualification year",
-      "description": "Included as a connecting figure in the selected academic lineage.",
+      "description": "Austrian mathematician, later a professor in Amsterdam, known for his work on invariant theory and for the Weitzenböck connection and identity in differential geometry.",
       "reading": [
         {
           "label": "Genealogy source",
@@ -504,7 +504,7 @@ window.GENEALOGY_DATA = {
       "caption": "Complex analysis",
       "dateLabel": "1865–1945",
       "dateKind": "Lifespan",
-      "description": "Wilhelm Wirtinger worked on complex analysis, algebraic functions and the theory of several complex variables.",
+      "description": "Austrian mathematician in Vienna who worked on complex analysis, abelian functions and several complex variables, and gave his name to the Wirtinger derivatives.",
       "lifeDates": "1865–1945",
       "reading": [
         {
@@ -539,7 +539,7 @@ window.GENEALOGY_DATA = {
       "caption": "Graz",
       "dateLabel": "1873",
       "dateKind": "Qualification year",
-      "description": "Included as a connecting figure in the selected academic lineage.",
+      "description": "Austrian mathematician in Vienna who worked on the calculus of variations and co-founded both the journal Monatshefte für Mathematik und Physik and the Austrian Mathematical Society.",
       "reading": [
         {
           "label": "Genealogy source",
@@ -571,7 +571,7 @@ window.GENEALOGY_DATA = {
       "caption": "Projective geometry",
       "dateLabel": "1848–1894",
       "dateKind": "Lifespan",
-      "description": "Emil Weyr worked in descriptive and projective geometry.",
+      "description": "Czech geometer who became a professor in Vienna, worked on projective geometry and the theory of involutions, and co-founded Monatshefte für Mathematik und Physik.",
       "mgpId": 27233,
       "lifeDates": "1848–1894",
       "reading": [
@@ -608,7 +608,7 @@ window.GENEALOGY_DATA = {
       "caption": "Vienna",
       "dateLabel": "1861",
       "dateKind": "Qualification year",
-      "description": "Included as a connecting figure in the selected academic lineage.",
+      "description": "Austrian mathematician, astronomer and geodesist at Graz who wrote on non-Euclidean geometry and, as a keen alpinist, helped open up the Kamnik–Savinja Alps to tourism.",
       "reading": [
         {
           "label": "Genealogy source",
@@ -635,7 +635,7 @@ window.GENEALOGY_DATA = {
       "caption": "Vienna",
       "dateLabel": "1846",
       "dateKind": "Qualification year",
-      "description": "Included as a connecting figure in the selected academic lineage.",
+      "description": "Austrian mathematician and geophysicist who made geographical and magnetic observations on his travels through North and South America.",
       "reading": [
         {
           "label": "Genealogy source",
@@ -665,7 +665,7 @@ window.GENEALOGY_DATA = {
       "caption": "Potential theory",
       "dateLabel": "1832–1925",
       "dateKind": "Lifespan",
-      "description": "Carl Gottfried Neumann worked on potential theory and boundary-value problems; his name is associated with the Neumann series.",
+      "description": "German mathematician at Leipzig who worked on potential theory, gave his name to the Neumann boundary condition and co-founded the journal Mathematische Annalen.",
       "note": "Selected adviser links are drawn from the cited genealogy sources. Other known advisers or branches may be omitted.",
       "mgpId": 32858,
       "lifeDates": "1832–1925",
@@ -700,7 +700,7 @@ window.GENEALOGY_DATA = {
       "caption": "Halle / Leipzig",
       "dateLabel": "1848 / 1853",
       "dateKind": "Year in genealogy record",
-      "description": "Included as a connecting figure in the selected academic lineage.",
+      "description": "German mathematician at Leipzig who wrote on elliptic integrals and perturbation theory, and belonged to the Saxon Academy of Sciences for half a century.",
       "note": "MGP names Jacobi for the 1848 Halle doctorate; it does not name an adviser for the 1853 Leipzig habilitation. Scheibner is not connected to Möbius here.",
       "mgpId": 18589,
       "reading": [
@@ -730,7 +730,7 @@ window.GENEALOGY_DATA = {
       "caption": "Leipzig",
       "dateLabel": "1858",
       "dateKind": "Year in genealogy record",
-      "description": "Included as a connecting figure in the selected academic lineage.",
+      "description": "German-Swiss geometer at ETH Zurich, known for his textbook on descriptive geometry and for German editions of George Salmon’s geometry books, popularly called ‘Salmon–Fiedler’.",
       "note": "The MGP record lists Möbius and Wilhelm Gottlieb Hankel. This selected graph follows only Möbius; it is not a complete adviser list.",
       "mgpId": 27250,
       "reading": [
@@ -760,7 +760,7 @@ window.GENEALOGY_DATA = {
       "caption": "Königsberg",
       "dateLabel": "1831",
       "dateKind": "Year in genealogy record",
-      "description": "Included as a connecting figure in the selected academic lineage.",
+      "description": "German mathematician at Königsberg whose doctoral thesis gave the first known construction of a regular 257-sided polygon with compass and straightedge.",
       "note": "Selected adviser links are drawn from the cited genealogy sources. Other known advisers or branches may be omitted.",
       "reading": [
         {
@@ -790,7 +790,7 @@ window.GENEALOGY_DATA = {
       "caption": "The Hessian",
       "dateLabel": "1811–1874",
       "dateKind": "Lifespan",
-      "description": "Otto Hesse worked in algebraic geometry and studied the determinant now associated with the Hessian matrix.",
+      "description": "German mathematician who worked on algebraic curves and invariant theory and introduced the determinant of second derivatives now called the Hessian.",
       "note": "Selected adviser links are drawn from the cited genealogy sources. Other known advisers or branches may be omitted.",
       "lifeDates": "1811–1874",
       "reading": [
@@ -825,7 +825,7 @@ window.GENEALOGY_DATA = {
       "caption": "Elliptic functions & dynamics",
       "dateLabel": "1804–1851",
       "dateKind": "Lifespan",
-      "description": "Carl Gustav Jacob Jacobi made major contributions to elliptic functions, dynamics and determinants. His name is associated with the Jacobian.",
+      "description": "German mathematician at Königsberg who, alongside Abel, founded the theory of elliptic functions and made lasting contributions to dynamics, determinants and number theory.",
       "note": "Selected adviser links are drawn from the cited genealogy sources. Other known advisers or branches may be omitted.",
       "mgpId": 15635,
       "lifeDates": "1804–1851",
@@ -861,7 +861,7 @@ window.GENEALOGY_DATA = {
       "caption": "Göttingen",
       "dateLabel": "1820",
       "dateKind": "Year in genealogy record",
-      "description": "Included as a connecting figure in the selected academic lineage.",
+      "description": "German mathematician who began as an assistant to the astronomer Johann Elert Bode and helped make the University of Berlin a leading centre for mathematics.",
       "note": "Selected adviser links are drawn from the cited genealogy sources. Other known advisers or branches may be omitted.",
       "mgpId": 41423,
       "reading": [
@@ -892,7 +892,7 @@ window.GENEALOGY_DATA = {
       "caption": "Geometry & the Möbius strip",
       "dateLabel": "1790–1868",
       "dateKind": "Lifespan",
-      "description": "August Ferdinand Möbius worked in projective geometry and is known for the one-sided surface now called the Möbius strip.",
+      "description": "German mathematician and astronomer at Leipzig who introduced barycentric coordinates and is remembered for the one-sided Möbius strip and Möbius transformations.",
       "note": "Selected adviser links are drawn from the cited genealogy sources. Other known advisers or branches may be omitted.",
       "mgpId": 35953,
       "lifeDates": "1790–1868",
@@ -928,7 +928,7 @@ window.GENEALOGY_DATA = {
       "caption": "Göttingen",
       "dateLabel": "1786",
       "dateKind": "Year in genealogy record",
-      "description": "Included as a connecting figure in the selected academic lineage.",
+      "description": "German mathematician at Helmstedt and Halle who studied partial differential equations, giving his name to the Pfaffian, and supervised Gauss’s doctorate.",
       "note": "Selected adviser links are drawn from the cited genealogy sources. Other known advisers or branches may be omitted.",
       "mgpId": 18230,
       "reading": [
@@ -958,7 +958,7 @@ window.GENEALOGY_DATA = {
       "caption": "Leipzig",
       "dateLabel": "1739",
       "dateKind": "Year in genealogy record",
-      "description": "Included as a connecting figure in the selected academic lineage.",
+      "description": "German mathematician and epigrammatist at Göttingen whose textbook Mathematische Anfangsgründe was widely used and who wrote an early history of mathematics.",
       "note": "Selected adviser links are drawn from the cited genealogy sources. Other known advisers or branches may be omitted.",
       "mgpId": 66476,
       "reading": [
@@ -989,7 +989,7 @@ window.GENEALOGY_DATA = {
       "caption": "Göttingen",
       "dateLabel": "1773",
       "dateKind": "Year in genealogy record",
-      "description": "Included as a connecting figure in the selected academic lineage.",
+      "description": "German physicist who taught at Erlangen before becoming professor of physics at Göttingen, where his father, the astronomer Tobias Mayer, had also been a professor.",
       "note": "Selected adviser links are drawn from the cited genealogy sources. Other known advisers or branches may be omitted.",
       "mgpId": 57659,
       "reading": [
@@ -1021,7 +1021,7 @@ window.GENEALOGY_DATA = {
       "caption": "Göttingen",
       "dateLabel": "1796",
       "dateKind": "Year in genealogy record",
-      "description": "Included as a connecting figure in the selected academic lineage.",
+      "description": "German mathematician at Göttingen, celebrated as a brilliant lecturer at a time when his colleague Gauss disliked teaching.",
       "note": "Selected adviser links are drawn from the cited genealogy sources. Other known advisers or branches may be omitted.",
       "mgpId": 57667,
       "reading": [
@@ -1052,7 +1052,7 @@ window.GENEALOGY_DATA = {
       "caption": "Göttingen",
       "dateLabel": "1765",
       "dateKind": "Year in genealogy record",
-      "description": "Included as a connecting figure in the selected academic lineage.",
+      "description": "German physicist and writer at Göttingen who discovered the branching electrical patterns called Lichtenberg figures and is celebrated for his aphorisms.",
       "note": "Selected adviser links are drawn from the cited genealogy sources. Other known advisers or branches may be omitted.",
       "reading": [
         {
@@ -1081,7 +1081,7 @@ window.GENEALOGY_DATA = {
       "caption": "Photographic optics",
       "dateLabel": "1807–1891",
       "dateKind": "Lifespan",
-      "description": "Joseph Petzval worked in mathematical optics and the design of photographic lenses.",
+      "description": "Hungarian mathematician who taught in Pest and Vienna, designed the fast Petzval portrait lens and gave his name to Petzval field curvature in optics.",
       "note": "Selected adviser links are drawn from the cited genealogy sources. Other known advisers or branches may be omitted. This is a boundary of the selected display, not a claim that no earlier scholarly connections exist.",
       "lifeDates": "1807–1891",
       "reading": [
@@ -1116,7 +1116,7 @@ window.GENEALOGY_DATA = {
       "caption": "Prague",
       "dateLabel": "1822",
       "dateKind": "Year in genealogy record",
-      "description": "Included as a connecting figure in the selected academic lineage.",
+      "description": "Bohemian-born mathematician who taught in Salzburg and at the University of Vienna, best known for an early paper on representing complex numbers geometrically.",
       "note": "Selected adviser links are drawn from the cited genealogy sources. Other known advisers or branches may be omitted.",
       "reading": [
         {
@@ -1145,7 +1145,7 @@ window.GENEALOGY_DATA = {
       "caption": "Foundations of analysis",
       "dateLabel": "1781–1848",
       "dateKind": "Lifespan",
-      "description": "Bernard Bolzano developed rigorous foundations for analysis and worked on continuity, infinite sets and logic.",
+      "description": "Bohemian priest, philosopher and mathematician in Prague who gave the first purely analytic proof of the intermediate value theorem and wrote on the paradoxes of the infinite.",
       "note": "The genealogy poster gives 1805, while the MacTutor biography dates his doctorate to 1804. His lifespan is displayed instead of silently choosing between those qualification dates. This is a boundary of the selected display, not a claim that no earlier scholarly connections exist.",
       "lifeDates": "1781–1848",
       "reading": [
@@ -1179,7 +1179,7 @@ window.GENEALOGY_DATA = {
       "caption": "Halle",
       "dateLabel": "1713",
       "dateKind": "Year in genealogy record",
-      "description": "Included as a connecting figure in the selected academic lineage.",
+      "description": "German mathematician and physicist at Leipzig whose rotating glass-globe friction machine helped open a new era of experiments with electricity.",
       "note": "MGP records the doctorate in 1713, with Wichmannshausen and Planer as advisers. Only the Planer branch is expanded here.",
       "mgpId": 57670,
       "reading": [
@@ -1210,7 +1210,7 @@ window.GENEALOGY_DATA = {
       "caption": "Halle / Tübingen",
       "dateLabel": "1686 / 1709",
       "dateKind": "Year in genealogy record",
-      "description": "Included as a connecting figure in the selected academic lineage.",
+      "description": "German mathematician who spent his career at Wittenberg, rising to professor of higher mathematics and serving as the university’s prorector.",
       "note": "Selected adviser links are drawn from the cited genealogy sources. Other known advisers or branches may be omitted.",
       "mgpId": 128986,
       "reading": [
@@ -1241,7 +1241,7 @@ window.GENEALOGY_DATA = {
       "caption": "Halle",
       "dateLabel": "1683",
       "dateKind": "Year in genealogy record",
-      "description": "Included as a connecting figure in the selected academic lineage.",
+      "description": "German scholar at Wittenberg who wrote on astronomy and natural philosophy, including a master’s dissertation on astronomical conjunctions.",
       "note": "Selected adviser links are drawn from the cited genealogy sources. Other known advisers or branches may be omitted.",
       "mgpId": 128046,
       "reading": [
@@ -1272,7 +1272,7 @@ window.GENEALOGY_DATA = {
       "caption": "Halle",
       "dateLabel": "1656 / 1660 / 1687",
       "dateKind": "Year in genealogy record",
-      "description": "Included as a connecting figure in the selected academic lineage.",
+      "description": "German mathematician and Lutheran theologian who taught mathematics at Wittenberg before becoming professor of theology there.",
       "note": "Several qualifications have different advisers. The Quenstedt link belongs to the theology doctorate recorded for 1687. Dates here are qualification dates, not a time scale for every teaching relationship.",
       "mgpId": 127962,
       "reading": [
@@ -1304,7 +1304,7 @@ window.GENEALOGY_DATA = {
       "caption": "Helmstedt / Halle",
       "dateLabel": "1643 / 1644",
       "dateKind": "Year in genealogy record",
-      "description": "Included as a connecting figure in the selected academic lineage.",
+      "description": "German Lutheran theologian at Wittenberg whose Theologia didactico-polemica became a standard summary of orthodox Lutheran doctrine.",
       "note": "Selected adviser links are drawn from the cited genealogy sources. Other known advisers or branches may be omitted.",
       "reading": [
         {
@@ -1335,7 +1335,7 @@ window.GENEALOGY_DATA = {
       "caption": "Wittenberg",
       "dateLabel": "1630 / 1632 / 1634",
       "dateKind": "Year in genealogy record",
-      "description": "Included as a connecting figure in the selected academic lineage.",
+      "description": "German mathematician and astronomer who held Wittenberg’s chair of higher mathematics for over thirty years and wrote the textbook Synopsis mathematica.",
       "note": "Selected adviser links are drawn from the cited genealogy sources. Other known advisers or branches may be omitted.",
       "reading": [
         {
@@ -1366,7 +1366,7 @@ window.GENEALOGY_DATA = {
       "caption": "Wittenberg",
       "dateLabel": "1599 / 1600 / 1610",
       "dateKind": "Year in genealogy record",
-      "description": "Included as a connecting figure in the selected academic lineage.",
+      "description": "German astronomer, mathematician and physician who taught mathematics at Wittenberg and wrote books on optics and on twilight.",
       "note": "The Kepler and Brahe connections describe study and mentorship in Prague, not two modern doctoral supervisions. Other advisers in the historical genealogy are omitted.",
       "reading": [
         {
@@ -1397,7 +1397,7 @@ window.GENEALOGY_DATA = {
       "caption": "Planetary motion",
       "dateLabel": "1571–1630",
       "dateKind": "Lifespan",
-      "description": "Johannes Kepler formulated the laws of planetary motion, including the description of planetary orbits as ellipses.",
+      "description": "German astronomer who set out the three laws of planetary motion, showing that planets move in ellipses with the Sun at one focus.",
       "note": "Early scholarly connections should be read as teaching or mentorship. Kepler’s link to Rhodius is a historical study relationship.",
       "lifeDates": "1571–1630",
       "reading": [
@@ -1433,7 +1433,7 @@ window.GENEALOGY_DATA = {
       "caption": "Observational astronomy",
       "dateLabel": "1546–1601",
       "dateKind": "Lifespan",
-      "description": "Tycho Brahe made detailed astronomical observations that became central to the development of planetary astronomy.",
+      "description": "Danish astronomer whose precise naked-eye observations at his Uraniborg observatory gave Kepler the data for his laws of planetary motion.",
       "note": "The historical record includes study and mentorship, not a modern doctorate. The degree-like years in the poster are not used as a doctoral qualification here.",
       "lifeDates": "1546–1601",
       "reading": [
@@ -1469,7 +1469,7 @@ window.GENEALOGY_DATA = {
       "caption": "Wittenberg",
       "dateLabel": "1545",
       "dateKind": "Year in genealogy record",
-      "description": "Included as a connecting figure in the selected academic lineage.",
+      "description": "German physician, astronomer and reformer at Wittenberg who married Philipp Melanchthon’s daughter and later spent twelve years in prison accused of crypto-Calvinism.",
       "note": "Selected adviser links are drawn from the cited genealogy sources. Other known advisers or branches may be omitted.",
       "reading": [
         {
@@ -1500,7 +1500,7 @@ window.GENEALOGY_DATA = {
       "caption": "Wittenberg",
       "dateLabel": "1535",
       "dateKind": "Year in genealogy record",
-      "description": "Included as a connecting figure in the selected academic lineage.",
+      "description": "Austrian-born mathematician whose Narratio prima first announced Copernicus’s heliocentric theory in print, and who later compiled monumental trigonometric tables.",
       "note": "The Copernicus link denotes subsequent study with Copernicus, not supervision of the Wittenberg qualification recorded in 1535.",
       "reading": [
         {
@@ -1532,7 +1532,7 @@ window.GENEALOGY_DATA = {
       "caption": "Heliocentric astronomy",
       "dateLabel": "1473–1543",
       "dateKind": "Lifespan",
-      "description": "Nicolaus Copernicus presented his heliocentric planetary model in De revolutionibus orbium coelestium.",
+      "description": "Polish astronomer whose De revolutionibus orbium coelestium set out a heliocentric system, with the Earth and the other planets moving around the Sun.",
       "note": "The archived genealogy prints 1499 alongside several institutions. This is not presented as his doctoral date. His connection with Novara concerns astronomical study in Bologna.",
       "lifeDates": "1473–1543",
       "reading": [
@@ -1564,7 +1564,7 @@ window.GENEALOGY_DATA = {
       "caption": "Tübingen",
       "dateLabel": "1571 / 1576",
       "dateKind": "Year in genealogy record",
-      "description": "Included as a connecting figure in the selected academic lineage.",
+      "description": "German astronomer at Tübingen who helped publicise the Copernican system and wrote Epitome astronomiae, a popular textbook that ran to seven editions.",
       "note": "Selected adviser links are drawn from the cited genealogy sources. Other known advisers or branches may be omitted. This is a boundary of the selected display, not a claim that no earlier scholarly connections exist.",
       "reading": [
         {
@@ -1596,7 +1596,7 @@ window.GENEALOGY_DATA = {
       "caption": "Florence / Bologna",
       "dateLabel": "1483",
       "dateKind": "Year in genealogy record",
-      "description": "Included as a connecting figure in the selected academic lineage.",
+      "description": "Italian astronomer and astrologer who taught at Bologna for two decades, where the young Copernicus assisted him in observing the Moon pass in front of the star Aldebaran.",
       "note": "Selected adviser links are drawn from the cited genealogy sources. Other known advisers or branches may be omitted.",
       "reading": [
         {
@@ -1627,7 +1627,7 @@ window.GENEALOGY_DATA = {
       "caption": "Trigonometry & astronomy",
       "dateLabel": "1436–1476",
       "dateKind": "Lifespan",
-      "description": "Regiomontanus worked on astronomical calculation and the development of systematic trigonometry.",
+      "description": "German astronomer and mathematician whose De triangulis omnimodis established trigonometry as a subject in its own right, and who printed scientific works at his own press in Nuremberg.",
       "note": "Selected adviser links are drawn from the cited genealogy sources. Other known advisers or branches may be omitted.",
       "lifeDates": "1436–1476",
       "reading": [
@@ -1661,7 +1661,7 @@ window.GENEALOGY_DATA = {
       "caption": "Mathematics & bookkeeping",
       "dateLabel": "1445–1517",
       "dateKind": "Lifespan",
-      "description": "Luca Pacioli wrote the Summa de arithmetica, including its account of double-entry bookkeeping, and explored proportion in Divina proportione.",
+      "description": "Italian Franciscan friar and mathematician whose Summa de arithmetica gave the first printed account of double-entry bookkeeping, and who wrote De divina proportione, illustrated by Leonardo da Vinci.",
       "note": "Selected adviser links are drawn from the cited genealogy sources. Other known advisers or branches may be omitted. This is a boundary of the selected display, not a claim that no earlier scholarly connections exist.",
       "lifeDates": "1445–1517",
       "reading": [
@@ -1696,7 +1696,7 @@ window.GENEALOGY_DATA = {
       "caption": "Vienna",
       "dateLabel": "1440",
       "dateKind": "Year in genealogy record",
-      "description": "Included as a connecting figure in the selected academic lineage.",
+      "description": "Austrian astronomer at Vienna whose Theoricae novae planetarum became a standard introduction to Ptolemaic astronomy, and who helped bring tables of sines into use in Europe.",
       "note": "This early branch is retained as a genealogy-source relationship, not an independently verified modern supervision. The poster’s 1440 entry is not labelled as a doctorate.",
       "reading": [
         {
@@ -1726,7 +1726,7 @@ window.GENEALOGY_DATA = {
       "caption": "Vienna",
       "dateLabel": "1406",
       "dateKind": "Year in genealogy record",
-      "description": "Included as a connecting figure in the selected academic lineage.",
+      "description": "Austrian astronomer and mathematician who lectured exclusively on mathematics and astronomy at Vienna and was known for his astronomical tables.",
       "note": "Selected adviser links are drawn from the cited genealogy sources. Other known advisers or branches may be omitted.",
       "reading": [
         {
@@ -1756,7 +1756,7 @@ window.GENEALOGY_DATA = {
       "caption": "Paris",
       "dateLabel": "1363 / 1375",
       "dateKind": "Year in genealogy record",
-      "description": "Included as a connecting figure in the selected academic lineage.",
+      "description": "German theologian and astronomer who taught at Paris, wrote against astrology, urged a general council to end the Great Schism and helped found Vienna’s theology faculty.",
       "note": "Selected adviser links are drawn from the cited genealogy sources. Other known advisers or branches may be omitted.",
       "reading": [
         {
@@ -1785,7 +1785,7 @@ window.GENEALOGY_DATA = {
       "caption": "Medieval mathematics",
       "dateLabel": "c. 1323–1382",
       "dateKind": "Lifespan",
-      "description": "Nicole Oresme studied mathematical representations of varying quantities and developed early arguments about infinite series.",
+      "description": "French scholar and bishop of Lisieux who represented changing quantities with graphs, proved that the harmonic series diverges and wrote an influential treatise on money.",
       "note": "The historical poster does not supply a degree year. It gives a birth date around 1320; MacTutor uses 1323. The display therefore uses an approximate lifespan. This is a boundary of the selected display, not a claim that no earlier scholarly connections exist.",
       "lifeDates": "c. 1323–1382",
       "reading": [
